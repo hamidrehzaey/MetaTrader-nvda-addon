@@ -25,7 +25,7 @@ addon_info = {
 	# Translators: Long description to be shown for this add-on on add-on information from add-ons manager
 	"addon_description": _("""Accessibility add-on for MetaTrader 4 and 5: fast navigation, instant Close price announcement, quick trade actions, and multi-timeframe CSV export."""),
 	# version
-	"addon_version": "2026.2",
+	"addon_version": "2026.3.1",
 	# Author(s)
 	"addon_author": "hamidrehzaey <hamidrehzaey@gmail.com>",
 	# URL for the add-on documentation support

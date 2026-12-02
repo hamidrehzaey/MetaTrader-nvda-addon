@@ -4,7 +4,7 @@
 
 * Authors: hamidrehzaey
 * Updated on 02/12/2026
-* Download the [stable version](https://github.com/hamidrehzaey/MetaTrader-nvda-addon/releases/download/v2026.2/MetaTrader-2026.2.nvda-addon)
+* Download the [stable version](https://github.com/hamidrehzaey/MetaTrader-nvda-addon/releases/download/v2026.3.1/MetaTrader-2026.3.1.nvda-addon)
 * Compatibility: NVDA 2022.1 and beyond.
 
 ## Overview
