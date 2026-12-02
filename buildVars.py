@@ -16,18 +16,18 @@ def _(arg):
 # Add-on information variables
 addon_info = {
 	# add-on Name/identifier, internal for NVDA
-	"addon_name": "metatrader",
+	"addon_name": "MetaTrader",
 	# Add-on summary, usually the user visible name of the addon.
 	# Translators: Summary for this add-on
 	# to be shown on installation and add-on information found in Add-ons Manager.
 	"addon_summary": _("MetaTrader"),
 	# Add-on description
 	# Translators: Long description to be shown for this add-on on add-on information from add-ons manager
-	"addon_description": _("""moves between items."""),
+	"addon_description": _("""Accessibility add-on for MetaTrader 4 and 5: fast navigation, instant Close price announcement, quick trade actions, and multi-timeframe CSV export."""),
 	# version
-	"addon_version": "2026.1",
+	"addon_version": "2026.2",
 	# Author(s)
-	"addon_author": "hamid rezaei",
+	"addon_author": "hamidrehzaey <hamidrehzaey@gmail.com>",
 	# URL for the add-on documentation support
 	"addon_url": "https://github.com/hamidrehzaey/MetaTrader-nvda-addon",
 	# URL for the add-on repository where the source code can be found
@@ -37,7 +37,7 @@ addon_info = {
 	# Minimum NVDA version supported (e.g. "2018.3.0", minor version is optional)
 	"addon_minimumNVDAVersion": "2022.1",
 	# Last NVDA version supported/tested (e.g. "2018.4.0", ideally more recent than minimum version)
-	"addon_lastTestedNVDAVersion": "2026.1,
+	"addon_lastTestedNVDAVersion": "2026.2",
 	# Add-on update channel (default is None, denoting stable releases,
 	# and for development releases, use "dev".)
 	# Do not change unless you know what you are doing!
@@ -56,7 +56,7 @@ addon_info = {
 # pythonSources = ["addon/globalPlugins/*.py"]
 # For more information on SCons Glob expressions please take a look at:
 # https://scons.org/doc/production/HTML/scons-user/apd.html
-pythonSources = ["addon/appModules/*.py"]
+pythonSources = ["addon/appModules/*.py", "addon/installTasks.py"]
 
 # Files that contain strings for translation. Usually your python sources
 i18nSources = pythonSources + ["buildVars.py"]
@@ -75,4 +75,4 @@ baseLanguage = "en"
 # If you need to add support for markup such as tables, fill out the below list.
 # Extensions string must be of the form "markdown.extensions.extensionName"
 # e.g. "markdown.extensions.tables" to add tables.
-markdownExtensions = []
+markdownExtensions = ["markdown.extensions.tables", "markdown.extensions.md_in_html"]
